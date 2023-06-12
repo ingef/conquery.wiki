@@ -143,7 +143,7 @@ A `PluginConfig` is used to define settings for Conquery plugins.
 Different types of PluginConfig can be used by setting `type` to one of the following values:
 
 
-### FORM_BACKEND<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L40-L43)</sup></sub></sup>
+### FORM_BACKEND<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L39-L42)</sup></sub></sup>
 {@link PluginConfig} for an external form backend. The external form backend must implement the <a href="https://github.com/ingef/conquery/tree/develop/backend/src/main/resources/com/bakdata/conquery/external/openapi-form-backend.yaml">OpenAPI spec</a> for external form backend.
 
 <details><summary>Details</summary><p>
@@ -154,14 +154,14 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L73) | authentication | `@Valid @NotNull AuthenticationClientFilterProvider` | `null` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L54) | baseURI | `@NotNull URI` | `null` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L70) | conqueryApiUrl | `@NotNull URL` | `null` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L57) | formConfigPath | `String` | `"form-config"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L67) | healthCheckPath | `String` | `"health"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L51) | id | `String` | `null` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L60) | postFormPath | `String` | `"task"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L63) | statusTemplatePath | `String` |  |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L72) | authentication | `@Valid @NotNull AuthenticationClientFilterProvider` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L53) | baseURI | `@NotNull URI` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L69) | conqueryApiUrl | `@NotNull URL` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L56) | formConfigPath | `String` | `"form-config"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L66) | healthCheckPath | `String` | `"health"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L50) | id | `String` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L59) | postFormPath | `String` | `"task"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FormBackendConfig.java#L62) | statusTemplatePath | `String` |  |  |  | 
 </p></details>
 
 ### MANUAL<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ManualConfig.java#L17-L20)</sup></sub></sup>
