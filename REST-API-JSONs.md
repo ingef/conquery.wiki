@@ -839,7 +839,7 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/types/ResultType$ListT.java) | elementType | [@NonNull ResultType](#Base-ResultType) | ? |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/types/ResultType$ListT.java) | elementType | [@NonNull ResultType<T>](#Base-ResultType) | ? |  |  | 
 </p></details>
 
 ### MONEY<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/types/ResultType$MoneyT.java)</sup></sub></sup>
