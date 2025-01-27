@@ -217,7 +217,7 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/CSVConfig.java#L35) | skipHeader | `boolean` | `false` |  |  | 
 </p></details>
 
-### Type ClusterConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L15)</sup></sub></sup>
+### Type ClusterConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L29)</sup></sub></sup>
 
 
 <details><summary>Details</summary><p>
@@ -228,19 +228,18 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L68-L72) | backpressure | `@jakarta.validation.constraints.Min(0) int` | `1500` |  | Amount of backpressure before jobs can volunteer to block to send messages to their shards. <p> Mostly {@link com.bakdata.conquery.models.jobs.ImportJob} is interested in this. Note that an average import should create more than #Entities / {@linkplain #entityBucketSize} jobs (via {@link com.bakdata.conquery.models.jobs.CalculateCBlocksJob}) in short succession, which will cause it to sleep. This field helps alleviate memory pressure on the Shards by slowing down the Manager, should it be sending too fast. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L33-L37) | columnValuesPerChunk | `int` | `1000` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L31) | connectRetryTimeout | `Duration` | `"30 seconds"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L26) | entityBucketSize | `@jakarta.validation.constraints.Min(1) int` | `1000` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L30) | heartbeatTimeout | `Duration` | `"1 minute"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L29) | idleTimeOut | `Duration` | `"5 minutes"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L20) | managerURL | `@Valid @NotNull InetAddress` | `"localhost"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L47-L50) | messageChunkSize | `@NotNull @Valid DataSize` | `"4 kibibytes"` |  | {@link org.apache.mina.core.buffer.IoBuffer} size, that mina allocates. We assume a pagesize of 4096 bytes == 4 kibibytes | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L23) | mina | [MinaConfig](#Type-MinaConfig) |  |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L40-L44) | networkSessionMaxQueueLength | `int` | `5` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L18) | port | `@io.dropwizard.validation.PortRange int` | `16170` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L62-L65) | softPoolBaselineSize | `long` | `100` |  | The number of soft references the soft pool should retain after cleaning. The actual number of {@link org.apache.mina.core.buffer.IoBuffer} | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L55-L57) | softPoolCleanerPause | `@NotNull @Valid Duration` | `"10 seconds"` |  | How long the soft pool cleaner waits before reducing the pool size down to softPoolBaselineSize. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L79-L83) | backpressure | `@jakarta.validation.constraints.Min(0) int` | `1500` |  | Amount of backpressure before jobs can volunteer to block to send messages to their shards. <p> Mostly {@link com.bakdata.conquery.models.jobs.ImportJob} is interested in this. Note that an average import should create more than #Entities / {@linkplain #entityBucketSize} jobs (via {@link com.bakdata.conquery.models.jobs.CalculateCBlocksJob}) in short succession, which will cause it to sleep. This field helps alleviate memory pressure on the Shards by slowing down the Manager, should it be sending too fast. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L65-L69) | columnValuesPerChunk | `int` | `1000` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L45) | connectRetryTimeout | `Duration` | `"30 seconds"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L40) | entityBucketSize | `@jakarta.validation.constraints.Min(1) int` | `1000` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L44) | heartbeatTimeout | `Duration` | `"1 minute"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L43) | idleTimeOut | `Duration` | `"5 minutes"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L56-L60) | initialIoBufferSizeBytes | `@jakarta.validation.constraints.Max(2147483643) @jakarta.validation.constraints.Min(64) int` | `8192` |  | Defines the starting buffer allocation size. Larger can reduce reallocations, but can cause a greater memory demand. <p/> May only touch this for testing purposes. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L34) | managerURL | `@Valid @NotNull InetAddress` | `"localhost"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L47-L51) | maxIoBufferSizeBytes | `@jakarta.validation.constraints.Max(2147483643) @jakarta.validation.constraints.Min(64) int` | `2147483643` |  | Defines the maximum buffer size inclusive 4 bytes for a header. Objects larger than this size cannot be sent over the cluster. <p/> May only touch this for testing purposes. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L37) | mina | `@Valid @NotNull DefaultSocketSessionConfig` |  |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L72-L76) | networkSessionMaxQueueLength | `int` | `5` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L32) | port | `@io.dropwizard.validation.PortRange int` | `16170` |  |  | 
 </p></details>
 
 ### Type ConqueryConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ConqueryConfig.java#L41)</sup></sub></sup>
