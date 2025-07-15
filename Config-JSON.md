@@ -218,7 +218,7 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/CSVConfig.java#L35) | skipHeader | `boolean` | `false` |  |  | 
 </p></details>
 
-### Type ClusterConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L27)</sup></sub></sup>
+### Type ClusterConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L26)</sup></sub></sup>
 
 
 <details><summary>Details</summary><p>
@@ -229,16 +229,15 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L53-L57) | columnValuesPerChunk | `int` | `1000` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L43) | connectRetryTimeout | `Duration` | `"30 seconds"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L38) | entityBucketSize | `@jakarta.validation.constraints.Min(1) int` | `1000` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L42) | heartbeatTimeout | `Duration` | `"1 minute"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L41) | idleTimeOut | `Duration` | `"5 minutes"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L45-L49) | initialIoBufferSize | `@DataSizeRange(min=64, max=2147483643) DataSize` | `"64 bytes"` |  | Defines the starting buffer allocation size. Larger can reduce reallocations, but can cause a greater memory demand. <p/> May only touch this for testing purposes. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L32) | managerURL | `@Valid @NotNull InetAddress` | `"localhost"` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L35) | mina | `@Valid @NotNull DefaultSocketSessionConfig` |  |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L60-L64) | networkSessionMaxQueueLength | `int` | `5` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L30) | port | `@io.dropwizard.validation.PortRange int` | `16170` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L50-L54) | columnValuesPerChunk | `int` | `1000` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L40) | connectRetryTimeout | `Duration` | `"30 seconds"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L39) | heartbeatTimeout | `Duration` | `"1 minute"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L38) | idleTimeOut | `Duration` | `"5 minutes"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L42-L46) | initialIoBufferSize | `@DataSizeRange(min=64, max=2147483643) DataSize` | `"64 bytes"` |  | Defines the starting buffer allocation size. Larger can reduce reallocations, but can cause a greater memory demand. <p/> May only touch this for testing purposes. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L31) | managerURL | `@Valid @NotNull InetAddress` | `"localhost"` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L34) | mina | `@Valid @NotNull DefaultSocketSessionConfig` |  |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L57-L61) | networkSessionMaxQueueLength | `int` | `5` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ClusterConfig.java#L29) | port | `@io.dropwizard.validation.PortRange int` | `16170` |  |  | 
 </p></details>
 
 ### Type ConqueryConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/ConqueryConfig.java#L41)</sup></sub></sup>
@@ -292,7 +291,7 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FrontendConfig.java#L97) | unit | `String` | `"€"` |  |  | 
 </p></details>
 
-### Type DatabaseConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L9-L13)</sup></sub></sup>
+### Type DatabaseConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L10-L14)</sup></sub></sup>
 Connection properties for a SQL database. <p/> Currently supported are HANA and Prostgres databases, see {@link DatabaseConfig#dialect}.
 
 <details><summary>Details</summary><p>
@@ -303,11 +302,11 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L34-L36) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L28-L30) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L23-L25) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L39-L41) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L44-L46) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L35-L37) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L29-L31) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L24-L26) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L41-L43) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L46-L48) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
 </p></details>
 
 ### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L6-L10)</sup></sub></sup>
