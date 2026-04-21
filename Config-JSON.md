@@ -292,25 +292,26 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FrontendConfig.java#L97) | unit | `String` | `"€"` |  |  | 
 </p></details>
 
-### Type DatabaseConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L10-L14)</sup></sub></sup>
-Connection properties for a SQL database. <p/> Currently supported are HANA and Prostgres databases, see {@link DatabaseConfig#dialect}.
+### Type DatabaseConnectionConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L16-L20)</sup></sub></sup>
+Connection properties for a SQL database. <p/> Currently supported are HANA and Prostgres databases, see {@link DatabaseConnectionConfig#dialect}.
 
 <details><summary>Details</summary><p>
 
-Java Type: `com.bakdata.conquery.models.config.DatabaseConfig`
+Java Type: `com.bakdata.conquery.models.config.DatabaseConnectionConfig`
 
 Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L35-L37) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L29-L31) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L24-L26) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L41-L43) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConfig.java#L46-L48) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L53) | connectivityTimeout | `Duration` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L42-L44) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L36-L38) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L31-L33) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L48-L50) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L55-L57) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
 </p></details>
 
-### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L6-L10)</sup></sub></sup>
+### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L9-L13)</sup></sub></sup>
 The dialect sets SQL vendor specific query transformation rules. <p/> There is no fallback dialect, so the dialect must fit the targeted database.
 Values:
 - `POSTGRESQL`: Dialect for PostgreSQL database
@@ -422,7 +423,7 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/QueryConfig.java#L20-L25) | secondaryIdSubPlanRetention | `int` | `15` |  | Limits how many subQuery-Plans should be cached between executions: This number limits how many sub-plans are cached per core so that outliers do not cause massive memory overhead. TODO Implement global limit of active secondaryId sub plans | 
 </p></details>
 
-### Type SqlConnectorConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L16-L22)</sup></sub></sup>
+### Type SqlConnectorConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L19-L25)</sup></sub></sup>
 Configuration for SQL databases to send dataset queries to. <p/> Multiple databases can be configured for different datasets.
 
 <details><summary>Details</summary><p>
@@ -433,10 +434,9 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L42-L44) | connectivityCheckTimeout | `Duration` | `null` |  | Timeout duration after which a database connection is considered unhealthy (defaults to connection timeout) | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L37-L39) | databaseConfigs | map from `String` to [DatabaseConfig](#Type-DatabaseConfig) | `null` |  | Keys must match the name of existing {@link Dataset}s. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L30) | enabled | `boolean` | `false` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L32-L34) | withPrettyPrinting | `boolean` | `false` |  | Determines if generated SQL should be formatted. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L41-L43) | databaseConfigs | map from `String` to [DatabaseConnectionConfig](#Type-DatabaseConnectionConfig) | `null` |  | Keys must match {@link Dataset#getDataSource()}. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L34) | enabled | `boolean` | `false` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/SqlConnectorConfig.java#L36-L38) | withPrettyPrinting | `boolean` | `false` |  | Determines if generated SQL should be formatted. | 
 </p></details>
 
 ### Type StandaloneConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/StandaloneConfig.java#L6)</sup></sub></sup>
