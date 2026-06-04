@@ -311,13 +311,12 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L55-L57) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
 </p></details>
 
-### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L9-L13)</sup></sub></sup>
+### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L10-L14)</sup></sub></sup>
 The dialect sets SQL vendor specific query transformation rules. <p/> There is no fallback dialect, so the dialect must fit the targeted database.
 Values:
-- `POSTGRESQL`: Dialect for PostgreSQL database
-
-- `HANA`: Dialect for SAP HANA database
-
+- `POSTGRESQL`: No description available
+- `CLICKHOUSE`: No description available
+- `HANA`: No description available
 
 <details><summary>Details</summary><p>
 
