@@ -292,7 +292,7 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FrontendConfig.java#L97) | unit | `String` | `"€"` |  |  | 
 </p></details>
 
-### Type DatabaseConnectionConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L16-L20)</sup></sub></sup>
+### Type DatabaseConnectionConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L12-L16)</sup></sub></sup>
 Connection properties for a SQL database. <p/> Currently supported are HANA and Prostgres databases, see {@link DatabaseConnectionConfig#dialect}.
 
 <details><summary>Details</summary><p>
@@ -303,18 +303,18 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L53) | connectivityTimeout | `Duration` | `null` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L42-L44) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L36-L38) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L31-L33) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L48-L50) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L55-L57) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L59) | connectivityTimeout | `Duration` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L48-L50) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L42-L44) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L27-L29) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L54-L56) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L33-L35) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L40) | propertiesFile | `String` | `null` |  |  | 
 </p></details>
 
-### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L10-L14)</sup></sub></sup>
+### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L9-L13)</sup></sub></sup>
 The dialect sets SQL vendor specific query transformation rules. <p/> There is no fallback dialect, so the dialect must fit the targeted database.
 Values:
-- `POSTGRESQL`: No description available
 - `CLICKHOUSE`: No description available
 - `HANA`: No description available
 
