@@ -292,7 +292,7 @@ Supported Fields:
 | [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/FrontendConfig.java#L97) | unit | `String` | `"€"` |  |  | 
 </p></details>
 
-### Type DatabaseConnectionConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L12-L16)</sup></sub></sup>
+### Type DatabaseConnectionConfig<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L13-L17)</sup></sub></sup>
 Connection properties for a SQL database. <p/> Currently supported are HANA and Prostgres databases, see {@link DatabaseConnectionConfig#dialect}.
 
 <details><summary>Details</summary><p>
@@ -303,13 +303,15 @@ Supported Fields:
 
 |  | Field | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- | --- |
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L59) | connectivityTimeout | `Duration` | `null` |  |  | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L48-L50) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L42-L44) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L27-L29) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L54-L56) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L33-L35) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
-| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L40) | propertiesFile | `String` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L74) | connectivityTimeout | `Duration` | `null` |  |  | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L63-L65) | databasePassword | `String` | `null` |  | Password used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L57-L59) | databaseUsername | `String` | `null` |  | Username used to connect to the database. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L28-L30) | dialect | [Dialect](#Type-Dialect) | `null` |  | SQL vendor specific dialect used to transform queries to SQL | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L69-L71) | jdbcConnectionUrl | `String` | `null` |  | Connections url in JDBC notation. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L41-L43) | matchingStatsRetries | `@jakarta.validation.constraints.Min(1) int` | `3` |  | Retries for matching stats. This is a bit of a workaround because some DBMS seem to struggle to properly communicate workload to HikariCP. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L34-L36) | matchingStatsWorkers | `@jakarta.validation.constraints.Min(1) int` | `5` |  | Maximum workers to schedule for matching stats. This depends on your HikariCP configuration as well. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L48-L50) | primaryColumn | `String` | `"pid"` |  | Name of the column which is shared among the table and all aggregations are grouped by. | 
+| [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/DatabaseConnectionConfig.java#L55) | propertiesFile | `String` | `null` |  |  | 
 </p></details>
 
 ### Type Dialect<sup><sub><sup> [✎](https://github.com/bakdata/conquery/edit/develop/backend/src/main/java/com/bakdata/conquery/models/config/Dialect.java#L9-L13)</sup></sub></sup>
